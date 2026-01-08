@@ -1,0 +1,8 @@
+{
+  "name": "VIDYAPOINT",
+  "description": "An intelligent, AI-moderated school network for students and teachers featuring real-time doubt solving, announcement summarization, and a secure social feed.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
